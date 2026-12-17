@@ -1,0 +1,8 @@
+{
+  "name": "AccessPro 360",
+  "description": "Enterprise User Management, Role-Based Access Control, Team Operations, and Security Audit Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
